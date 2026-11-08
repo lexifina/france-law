@@ -1,0 +1,603 @@
+{
+  "status": [
+    {
+      "provision": "Article 78",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527603"
+    },
+    {
+      "provision": "Article 79",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527604"
+    },
+    {
+      "provision": "Article 80",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527605"
+    },
+    {
+      "provision": "Article 81",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527606"
+    },
+    {
+      "provision": "Article 82",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527607"
+    },
+    {
+      "provision": "Article 83",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527608"
+    },
+    {
+      "provision": "Article 84",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527609"
+    },
+    {
+      "provision": "Article 85",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527610"
+    },
+    {
+      "provision": "Article 86",
+      "state": "repealed",
+      "by": null,
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527611"
+    },
+    {
+      "provision": "Article 90",
+      "state": "repealed",
+      "by": "Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527643"
+    },
+    {
+      "provision": "Article 91",
+      "state": "repealed",
+      "by": "Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527645"
+    },
+    {
+      "provision": "Article 92",
+      "state": "repealed",
+      "by": "Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527647"
+    },
+    {
+      "provision": "Article 93",
+      "state": "repealed",
+      "by": "Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "date": "1995-08-05",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527649"
+    }
+  ],
+  "notes": [
+    {
+      "provision": "Article 1",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527450"
+    },
+    {
+      "provision": "Article 1",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet ... - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240997"
+    },
+    {
+      "provision": "Article 2",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 8",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527453"
+    },
+    {
+      "provision": "Article 3",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet ... - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240995"
+    },
+    {
+      "provision": "Article 4",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet ... - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240999"
+    },
+    {
+      "provision": "Article 5",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 9",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527459"
+    },
+    {
+      "provision": "Article 6",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 3",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241002"
+    },
+    {
+      "provision": "Article 7",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 12",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527466"
+    },
+    {
+      "provision": "Article 11",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527471"
+    },
+    {
+      "provision": "Article 11",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 4",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241004"
+    },
+    {
+      "provision": "Article 12",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 3",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527474"
+    },
+    {
+      "provision": "Article 13",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 12",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241006"
+    },
+    {
+      "provision": "Article 13",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 5",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241006"
+    },
+    {
+      "provision": "Article 16",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 6",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241008"
+    },
+    {
+      "provision": "Article 17",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 7",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241010"
+    },
+    {
+      "provision": "Article 18",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 8",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241012"
+    },
+    {
+      "provision": "Article 24",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 9",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241014"
+    },
+    {
+      "provision": "Article 25",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 10",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241016"
+    },
+    {
+      "provision": "Article 26",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 7",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527491"
+    },
+    {
+      "provision": "Article 28",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527495"
+    },
+    {
+      "provision": "Article 34",
+      "note": "Modifié par Loi constitutionnelle n° 2003-276 du 28 mars 2003 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527504"
+    },
+    {
+      "provision": "Article 34",
+      "note": "Modifié par Loi constitutionnelle n°2005-205 du 1 mars 2005 - art. 3",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527505"
+    },
+    {
+      "provision": "Article 34",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 11",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241018"
+    },
+    {
+      "provision": "Article 34",
+      "note": "Modifié par LOI n°2024-200 du 8 mars 2024 - art. unique (V)",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049255019"
+    },
+    {
+      "provision": "Article 34-1",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 12",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241020"
+    },
+    {
+      "provision": "Article 35",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 13",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241022"
+    },
+    {
+      "provision": "Article 37-1",
+      "note": "Créé par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 3",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527509"
+    },
+    {
+      "provision": "Article 38",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 14",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241024"
+    },
+    {
+      "provision": "Article 39",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 4",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527515"
+    },
+    {
+      "provision": "Article 39",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 15",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241026"
+    },
+    {
+      "provision": "Article 41",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 16",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241029"
+    },
+    {
+      "provision": "Article 42",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 17",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241032"
+    },
+    {
+      "provision": "Article 43",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 18",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241036"
+    },
+    {
+      "provision": "Article 44",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 19",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241038"
+    },
+    {
+      "provision": "Article 45",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 20",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241040"
+    },
+    {
+      "provision": "Article 46",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 21",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241043"
+    },
+    {
+      "provision": "Article 47",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 22",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241054"
+    },
+    {
+      "provision": "Article 47-1",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 22",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241050"
+    },
+    {
+      "provision": "Article 47-2",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 22",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241048"
+    },
+    {
+      "provision": "Article 48",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 4",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527527"
+    },
+    {
+      "provision": "Article 48",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 23",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241057"
+    },
+    {
+      "provision": "Article 49",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 5",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527529"
+    },
+    {
+      "provision": "Article 49",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 24",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241062"
+    },
+    {
+      "provision": "Article 50-1",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 25",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241064"
+    },
+    {
+      "provision": "Article 51",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 6",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527532"
+    },
+    {
+      "provision": "Article 51-1",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 26",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241069"
+    },
+    {
+      "provision": "Article 51-2",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 26",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241066"
+    },
+    {
+      "provision": "Article 53-1",
+      "note": "Créé par Loi constitutionnelle n°93-1256 du 25 novembre ... - art. unique",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527535"
+    },
+    {
+      "provision": "Article 53-2",
+      "note": "Créé par Loi constitutionnelle n°99-568 du 8 juillet 1999 - art. unique",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527536"
+    },
+    {
+      "provision": "Article 56",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 27",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241071"
+    },
+    {
+      "provision": "Article 60",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 12",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527547"
+    },
+    {
+      "provision": "Article 60",
+      "note": "Modifié par Loi constitutionnelle n°2005-204 du 1 mars 2005 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527548"
+    },
+    {
+      "provision": "Article 61",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 28",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241074"
+    },
+    {
+      "provision": "Article 61-1",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 29",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241077"
+    },
+    {
+      "provision": "Article 62",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 30",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241079"
+    },
+    {
+      "provision": "Article 65",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 31",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241083"
+    },
+    {
+      "provision": "Article 66-1",
+      "note": "Créé par Loi constitutionnelle n°2007-239 du 23 février ... - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527559"
+    },
+    {
+      "provision": "Article 67",
+      "note": "Modifié par Loi constitutionnelle n°2007-238 du 23 février ... - art. unique",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527561"
+    },
+    {
+      "provision": "Article 68",
+      "note": "Modifié par Loi constitutionnelle n°2007-238 du 23 février ... - art. unique",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527564"
+    },
+    {
+      "provision": "Article 68-3",
+      "note": "Créé par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 10",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527569"
+    },
+    {
+      "provision": "Article 69",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 33",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241088"
+    },
+    {
+      "provision": "Article 70",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 11",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527574"
+    },
+    {
+      "provision": "Article 70",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 34",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241090"
+    },
+    {
+      "provision": "Article 71",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 35",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241092"
+    },
+    {
+      "provision": "Article 71",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 36",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241092"
+    },
+    {
+      "provision": "Article 71-1",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 41",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241106"
+    },
+    {
+      "provision": "Article 72",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 5",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527579"
+    },
+    {
+      "provision": "Article 72-1",
+      "note": "Créé par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 6",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527593"
+    },
+    {
+      "provision": "Article 72-2",
+      "note": "Créé par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 7",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527594"
+    },
+    {
+      "provision": "Article 72-3",
+      "note": "Créé par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 8",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527595"
+    },
+    {
+      "provision": "Article 72-3",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 37",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241095"
+    },
+    {
+      "provision": "Article 72-4",
+      "note": "Créé par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 8",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527596"
+    },
+    {
+      "provision": "Article 73",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 9",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527582"
+    },
+    {
+      "provision": "Article 73",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 38",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241099"
+    },
+    {
+      "provision": "Article 74",
+      "note": "Modifié par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 10",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527587"
+    },
+    {
+      "provision": "Article 74-1",
+      "note": "Créé par Loi constitutionnelle n°2003-276 du 28 mars 2003 - art. 11",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527597"
+    },
+    {
+      "provision": "Article 74-1",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 39",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241101"
+    },
+    {
+      "provision": "Article 75-1",
+      "note": "Créé par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 40",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241104"
+    },
+    {
+      "provision": "Article 76",
+      "note": "Abrogé par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 12",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527591"
+    },
+    {
+      "provision": "Article 76",
+      "note": "Modifié par Loi constitutionnelle n°98-610 du 20 juillet 1998 - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527592"
+    },
+    {
+      "provision": "Article 76",
+      "note": "Modifié par Loi constitutionnelle n°98-610 du 20 juillet 1998 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527592"
+    },
+    {
+      "provision": "Article 77",
+      "note": "Modifié par Loi constitutionnelle n°2007-237 du 23 février ... - art. unique",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527602"
+    },
+    {
+      "provision": "Article 87",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 42",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241112"
+    },
+    {
+      "provision": "Article 88",
+      "note": "Modifié par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 13",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527616"
+    },
+    {
+      "provision": "Article 88-1",
+      "note": "Modifié par LOI constitutionnelle n°2008-103 du 4 février 2008 - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000018077013"
+    },
+    {
+      "provision": "Article 88-2",
+      "note": "Modifié par Loi constitutionnelle n°2003-267 du 25 mars 2003 - art. unique",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527624"
+    },
+    {
+      "provision": "Article 88-2",
+      "note": "Modifié par LOI constitutionnelle n°2008-103 du 4 février 2008 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000018077026"
+    },
+    {
+      "provision": "Article 88-4",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 43",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240809"
+    },
+    {
+      "provision": "Article 88-4",
+      "note": "Modifié par LOI constitutionnelle n°2008-103 du 4 février 2008 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000018077021"
+    },
+    {
+      "provision": "Article 88-5",
+      "note": "Modifié par LOI constitutionnelle n°2008-103 du 4 février 2008 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527633"
+    },
+    {
+      "provision": "Article 88-5",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 44",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240652"
+    },
+    {
+      "provision": "Article 88-6",
+      "note": "Modifié par LOI constitutionnelle n°2008-103 du 4 février 2008 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000018077017"
+    },
+    {
+      "provision": "Article 88-6",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 47 (V)",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240659"
+    },
+    {
+      "provision": "Article 88-7",
+      "note": "Modifié par LOI constitutionnelle n°2008-103 du 4 février 2008 - art. 2",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000018077015"
+    },
+    {
+      "provision": "Article 89",
+      "note": "Modifié par LOI constitutionnelle n°2008-724 du 23 juillet... - art. 45",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019240655"
+    },
+    {
+      "provision": "Article 90",
+      "note": "Abrogé par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527643"
+    },
+    {
+      "provision": "Article 91",
+      "note": "Abrogé par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527645"
+    },
+    {
+      "provision": "Article 92",
+      "note": "Abrogé par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527647"
+    },
+    {
+      "provision": "Article 93",
+      "note": "Abrogé par Loi constitutionnelle n°95-880 du 4 août 1995 - art. 14",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527649"
+    },
+    {
+      "provision": "PREAMBULE",
+      "note": "Modifié par Loi constitutionnelle n°2005-205 du 1 mars 2005 - art. 1",
+      "source": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006527447"
+    }
+  ],
+  "source": {
+    "publisher": "Direction de l'information légale et administrative (LEGI database)",
+    "dump": "https://echanges.dila.gouv.fr/OPENDATA/LEGI/Freemium_legi_global_20261108-140000.tar.gz",
+    "dump_day": "2026-11-08",
+    "text": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006071194"
+  }
+}
