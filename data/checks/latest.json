@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-29T16:07:46Z",
+ "generated": "2026-11-30T15:07:23Z",
  "latest": {
   "legi|france/national/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {
     "checked": 119384,
@@ -13,16 +13,16 @@
     "newest_in_repo": "LEGITEXT000054665397",
     "pending": 75,
     "repo": 119374,
-    "source_in_scope": 119458
+    "source_in_scope": 119459
    },
-   "check_id": "fr-legi-20261129T160040Z",
+   "check_id": "fr-legi-20261130T150042Z",
    "commits": null,
    "corpus": "france/national/acts",
    "error": "RuntimeError: gate: 1 folder(s) differ from the builder's render, e.g. [\"textes/arrete/2025/arrete-2025-09-03-206618: ['ANNEXE-1.md', 'ANNEXE-2.md']\"]",
-   "finished": "2026-11-29T16:07:45Z",
+   "finished": "2026-11-30T15:07:22Z",
    "flags": [],
-   "gap": 305,
-   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 23 daily increments to LEGI_20261128-212330.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,123 texts, 119,458 with an article in force today (697,490 article files); the 35,527 others (repealed or spent) are in the history only, not listed",
+   "gap": 306,
+   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 25 daily increments to LEGI_20261130-101410.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,124 texts, 119,459 with an article in force today (697,493 article files); the 35,527 others (repealed or spent) are in the history only, not listed",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -37,9 +37,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-11-28",
+   "snapshot": "2026-11-30",
    "source": "legi",
-   "started": "2026-11-29T16:00:40Z",
+   "started": "2026-11-30T15:00:42Z",
    "unexplained": 0,
    "update": {
     "correction_files": 169,
@@ -48,10 +48,10 @@
     "extra_folders": 8,
     "held_folders": 84,
     "last_day": "2026-11-28",
-    "law_commits": 90,
-    "texts": 161,
-    "touched_folders": 168,
-    "until": "2026-11-29"
+    "law_commits": 91,
+    "texts": 162,
+    "touched_folders": 169,
+    "until": "2026-11-30"
    },
    "verify": null
   }
