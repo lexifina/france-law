@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for France only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-30 15:07 UTC, LEGI, DILA's open data of consolidated law (the data behind Légifrance): 1 addresses read; 0 added, 0 changed, 0 removed; the check failed; 306 not published, 0 of them with no reason.
+**Last check:** 2026-12-01 15:06 UTC, LEGI, DILA's open data of consolidated law (the data behind Légifrance): 1 addresses read; 0 added, 0 changed, 0 removed; the check failed; 386 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -19,6 +19,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-01 15:00](checks/2026-12.md#fr-legi-20261201t150034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 14:00](checks/2026-12.md#fr-legi-20261201t140033z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 13:00](checks/2026-12.md#fr-legi-20261201t130038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 12:00](checks/2026-12.md#fr-legi-20261201t120038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 11:00](checks/2026-12.md#fr-legi-20261201t110038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 09:00](checks/2026-12.md#fr-legi-20261201t090034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 08:00](checks/2026-12.md#fr-legi-20261201t080034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
+| [2026-12-01 05:00](checks/2026-12.md#fr-legi-20261201t050037z) | legi | 2 | 44 | 174 | 8 | 386 (0) | the check failed | — |
 | [2026-11-30 15:00](checks/2026-11.md#fr-legi-20261130t150042z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
 | [2026-11-30 14:00](checks/2026-11.md#fr-legi-20261130t140041z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
 | [2026-11-30 13:00](checks/2026-11.md#fr-legi-20261130t130034z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
