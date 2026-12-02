@@ -6,7 +6,7 @@
 
 Comment global-law surveille chaque pays : [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Cette page fait de même pour France seulement : chaque lecture d’une source officielle, sa date et ce qui en est ressorti (actes ajoutés, modifiés et retirés). La forme lisible par machine est dans [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), dans `git log` sous forme de commits `Kind: check`, et mois par mois dans [checks/](checks/).
 
-**Dernière vérification :** 2026-12-01 15:06 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 386 non publiés, dont 0 sans motif.
+**Dernière vérification :** 2026-12-02 15:07 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 411 non publiés, dont 0 sans motif.
 
 ## Sources
 
@@ -19,6 +19,15 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 
 | Début (UTC) | Source | Lues | Ajoutés | Modifiés | Retirés | Non publiés (sans motif) | Résultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 15:00](checks/2026-12.md#fr-legi-20261202t150033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 14:00](checks/2026-12.md#fr-legi-20261202t140033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 13:00](checks/2026-12.md#fr-legi-20261202t130037z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 12:00](checks/2026-12.md#fr-legi-20261202t120033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 11:00](checks/2026-12.md#fr-legi-20261202t110034z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 10:00](checks/2026-12.md#fr-legi-20261202t100033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 09:00](checks/2026-12.md#fr-legi-20261202t090033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 08:00](checks/2026-12.md#fr-legi-20261202t080033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
+| [2026-12-02 05:00](checks/2026-12.md#fr-legi-20261202t050037z) | legi | 2 | 19 | 189 | 5 | 411 (0) | la vérification a échoué | — |
 | [2026-12-01 15:00](checks/2026-12.md#fr-legi-20261201t150034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
 | [2026-12-01 14:00](checks/2026-12.md#fr-legi-20261201t140033z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
 | [2026-12-01 13:00](checks/2026-12.md#fr-legi-20261201t130038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
