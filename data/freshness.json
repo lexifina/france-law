@@ -1,6 +1,6 @@
 {
  "schema": "lexifina-trail-freshness/1",
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "note": "How current this repository is, from its check trail (data/checks/): the day each official source was last read with every act held here checked against it. tools/checktrail.py reads the trail.",
  "checked_against_official_source": "2026-11-25",
  "totals": {
@@ -8,8 +8,8 @@
   "by_status": {
    "current": 0,
    "pending-change": 0,
-   "stale": 0,
-   "unverified": 119384,
+   "stale": 119384,
+   "unverified": 0,
    "source-unavailable": 0
   }
  },
