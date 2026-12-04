@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-03T15:06:44Z",
+ "generated": "2026-12-04T15:36:42Z",
  "latest": {
   "legi|france/national/acts": {
    "attempt": 9,
    "audit": null,
    "census": {
     "checked": 119384,
-    "current": 119243,
-    "gone": 20,
+    "current": 119234,
+    "gone": 22,
     "held": 119384,
     "newest_at_source": "LEGITEXT000054665397",
     "newest_in_repo": "LEGITEXT000054665397",
-    "pending": 121,
-    "repo": 119351,
-    "source_in_scope": 119522
+    "pending": 128,
+    "repo": 119349,
+    "source_in_scope": 119542
    },
-   "check_id": "fr-legi-20261203T150034Z",
+   "check_id": "fr-legi-20261204T150051Z",
    "commits": null,
    "corpus": "france/national/acts",
    "error": "RuntimeError: gate: 1 folder(s) differ from the builder's render, e.g. [\"textes/arrete/2025/arrete-2025-09-03-206618: ['ANNEXE-1.md', 'ANNEXE-2.md']\"]",
-   "finished": "2026-12-03T15:06:43Z",
+   "finished": "2026-12-04T15:36:41Z",
    "flags": [],
-   "gap": 451,
-   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 28 daily increments to LEGI_20261202-212925.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,203 texts, 119,522 with an article in force today (697,559 article files); the 35,542 others (repealed or spent) are in the history only, not listed",
+   "gap": 483,
+   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 29 daily increments to LEGI_20261203-215001.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,224 texts, 119,542 with an article in force today (697,617 article files); the 35,542 others (repealed or spent) are in the history only, not listed",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -37,21 +37,21 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-02",
+   "snapshot": "2026-12-03",
    "source": "legi",
-   "started": "2026-12-03T15:00:34Z",
+   "started": "2026-12-04T15:00:51Z",
    "unexplained": 0,
    "update": {
-    "correction_files": 338,
-    "corrections": 60,
+    "correction_files": 377,
+    "corrections": 64,
     "cut": false,
-    "extra_folders": 20,
-    "held_folders": 144,
-    "last_day": "2026-12-03",
-    "law_commits": 185,
-    "texts": 296,
-    "touched_folders": 315,
-    "until": "2026-12-03"
+    "extra_folders": 22,
+    "held_folders": 153,
+    "last_day": "2026-12-04",
+    "law_commits": 208,
+    "texts": 325,
+    "touched_folders": 346,
+    "until": "2026-12-04"
    },
    "verify": null
   }
