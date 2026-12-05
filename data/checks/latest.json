@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-04T15:36:42Z",
+ "generated": "2026-12-05T15:05:54Z",
  "latest": {
   "legi|france/national/acts": {
    "attempt": 9,
    "audit": null,
    "census": {
     "checked": 119384,
-    "current": 119234,
-    "gone": 22,
+    "current": 119221,
+    "gone": 23,
     "held": 119384,
     "newest_at_source": "LEGITEXT000054665397",
     "newest_in_repo": "LEGITEXT000054665397",
-    "pending": 128,
-    "repo": 119349,
-    "source_in_scope": 119542
+    "pending": 140,
+    "repo": 119348,
+    "source_in_scope": 119558
    },
-   "check_id": "fr-legi-20261204T150051Z",
+   "check_id": "fr-legi-20261205T150033Z",
    "commits": null,
    "corpus": "france/national/acts",
-   "error": "RuntimeError: gate: 1 folder(s) differ from the builder's render, e.g. [\"textes/arrete/2025/arrete-2025-09-03-206618: ['ANNEXE-1.md', 'ANNEXE-2.md']\"]",
-   "finished": "2026-12-04T15:36:41Z",
+   "error": "RuntimeError: gate: 2 folder(s) differ from the builder's render, e.g. [\"textes/arrete/2025/arrete-2025-09-03-206618: ['ANNEXE-1.md', 'ANNEXE-2.md']\", \"textes/arrete/2026/arrete-2026-11-19-112970: ['ANNEXE.md', 'Annexe.md']\"]",
+   "finished": "2026-12-05T15:05:53Z",
    "flags": [],
-   "gap": 483,
-   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 29 daily increments to LEGI_20261203-215001.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,224 texts, 119,542 with an article in force today (697,617 article files); the 35,542 others (repealed or spent) are in the history only, not listed",
+   "gap": 516,
+   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 30 daily increments to LEGI_20261204-215915.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,243 texts, 119,558 with an article in force today (697,678 article files); the 35,542 others (repealed or spent) are in the history only, not listed",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -37,21 +37,21 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-03",
+   "snapshot": "2026-12-04",
    "source": "legi",
-   "started": "2026-12-04T15:00:51Z",
+   "started": "2026-12-05T15:00:33Z",
    "unexplained": 0,
    "update": {
-    "correction_files": 377,
-    "corrections": 64,
+    "correction_files": 409,
+    "corrections": 70,
     "cut": false,
-    "extra_folders": 22,
-    "held_folders": 153,
-    "last_day": "2026-12-04",
-    "law_commits": 208,
-    "texts": 325,
-    "touched_folders": 346,
-    "until": "2026-12-04"
+    "extra_folders": 23,
+    "held_folders": 166,
+    "last_day": "2026-12-05",
+    "law_commits": 225,
+    "texts": 354,
+    "touched_folders": 376,
+    "until": "2026-12-05"
    },
    "verify": null
   }
