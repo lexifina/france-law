@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-09T19:08:52Z",
+ "generated": "2026-12-09T20:01:56Z",
  "latest": {
   "legi|france/national/acts": {
-   "attempt": 3,
+   "attempt": 4,
    "audit": null,
    "census": {
     "checked": 119384,
@@ -15,11 +15,11 @@
     "repo": 119348,
     "source_in_scope": 119603
    },
-   "check_id": "fr-legi-20261209T185637Z",
+   "check_id": "fr-legi-20261209T195634Z",
    "commits": null,
    "corpus": "france/national/acts",
    "error": "RuntimeError: gate: 2 folder(s) differ from the builder's render, e.g. [\"textes/arrete/2025/arrete-2025-09-03-206618: ['ANNEXE-1.md', 'ANNEXE-2.md']\", \"textes/arrete/2026/arrete-2026-11-19-112970: ['ANNEXE.md', 'Annexe.md']\"]",
-   "finished": "2026-12-09T19:08:51Z",
+   "finished": "2026-12-09T20:01:55Z",
    "flags": [],
    "gap": 585,
    "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 34 daily increments to LEGI_20261208-215442.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,293 texts, 119,603 with an article in force today (697,894 article files); the 35,542 others (repealed or spent) are in the history only, not listed",
@@ -39,7 +39,7 @@
    },
    "snapshot": "2026-12-08",
    "source": "legi",
-   "started": "2026-12-09T18:56:37Z",
+   "started": "2026-12-09T19:56:34Z",
    "unexplained": 0,
    "update": {
     "correction_files": 445,
