@@ -99,6 +99,6 @@ Everything below is done by `tools/build.py`, deterministically.
 
 ## What an AI model did
 
-The builder, scanners, tools and this documentation were written by Claude (Anthropic) working as a coding agent for
+The builder, scanners, tools and this documentation were written by an AI coding agent working for
 Lexifina. No model reads, writes or changes legal text: the build is a deterministic program
 over DILA's data, and no model runs during it.
