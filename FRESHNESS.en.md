@@ -9,7 +9,7 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 ### LEGI, DILA's open data of consolidated law (the data behind Légifrance) · `france/national/acts`
 
 - The official source last read and every act held here checked against it: **2026-11-25 05:08 UTC**.
-- Acts held here: 119 384; current at the source: 119 139; changed at the source since the version held here: 220; no longer at the source: 25.
-- Not published: 675 (changed at the source since the version held here: 220, held here, no longer at the source: 25, new at the source, not published here yet: 309, in force later: 121); with no reason: 0.
+- Acts held here: 119 384; current at the source: 119 122; changed at the source since the version held here: 235; no longer at the source: 27.
+- Not published: 743 (changed at the source since the version held here: 235, held here, no longer at the source: 27, new at the source, not published here yet: 358, in force later: 123); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
