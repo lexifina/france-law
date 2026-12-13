@@ -6,7 +6,7 @@
 
 Comment global-law surveille chaque pays : [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Cette page fait de même pour France seulement : chaque lecture d’une source officielle, sa date et ce qui en est ressorti (actes ajoutés, modifiés et retirés). La forme lisible par machine est dans [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), dans `git log` sous forme de commits `Kind: check`, et mois par mois dans [checks/](checks/).
 
-**Dernière vérification :** 2026-12-12 15:06 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 769 non publiés, dont 0 sans motif.
+**Dernière vérification :** 2026-12-13 15:05 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 770 non publiés, dont 0 sans motif.
 
 ## Sources
 
@@ -19,6 +19,11 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 
 | Début (UTC) | Source | Lues | Ajoutés | Modifiés | Retirés | Non publiés (sans motif) | Résultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-13 15:00](checks/2026-12.md#fr-legi-20261213t150033z) | legi | 1 | 0 | 0 | 0 | 770 (0) | la vérification a échoué | — |
+| [2026-12-13 14:00](checks/2026-12.md#fr-legi-20261213t140037z) | legi | 1 | 0 | 0 | 0 | 770 (0) | la vérification a échoué | — |
+| [2026-12-13 13:00](checks/2026-12.md#fr-legi-20261213t130038z) | legi | 1 | 0 | 0 | 0 | 770 (0) | la vérification a échoué | — |
+| [2026-12-13 12:00](checks/2026-12.md#fr-legi-20261213t120038z) | legi | 2 | 0 | 0 | 0 | 770 (0) | la vérification a échoué | — |
+| [2026-12-13 05:00](checks/2026-12.md#fr-legi-20261213t050038z) | legi | 2 | 0 | 121 | 0 | 770 (0) | la vérification a échoué | — |
 | [2026-12-12 15:00](checks/2026-12.md#fr-legi-20261212t150033z) | legi | 1 | 0 | 0 | 0 | 769 (0) | la vérification a échoué | — |
 | [2026-12-12 14:00](checks/2026-12.md#fr-legi-20261212t140033z) | legi | 1 | 0 | 0 | 0 | 769 (0) | la vérification a échoué | — |
 | [2026-12-12 13:00](checks/2026-12.md#fr-legi-20261212t130038z) | legi | 1 | 0 | 0 | 0 | 769 (0) | la vérification a échoué | — |
