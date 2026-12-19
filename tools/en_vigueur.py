@@ -13,6 +13,13 @@ Each law commit carries the day its change took effect in an `In-force:` trailer
 so the trailer, not the commit date, is the source of truth). The text in force on a day is the last commit whose
 In-force day is on or before it. A folder holding more than 2,000 files is listed (path and blob id) rather than
 printed; add --text to print it anyway. Standard library only; works in a bare clone.
+
+Correction commits (Kind: correction) whose `Corrects: <text> <from>..<to>` range lies in the past are applied: on a
+day inside the range, each file the correction names (Files:, else the .md files it changes under its Act-path)
+takes the correction's version, or is absent when the correction's tree lacks it. Corrections of the current text
+("N file(s) under ... as published on main") take effect on their own In-force day like any commit. So a read does
+not scan the whole history, the ranged corrections are listed in data/corrections.tsv, complete through the commit
+its first line names; only commits after that one are scanned. `python tools/en_vigueur.py --index` rewrites it.
 """
 import datetime as dt
 import re
@@ -66,6 +73,105 @@ def folder_of(commit: str, name: str) -> str:
     sys.exit(f'{name}: {"ambiguous: " + ", ".join(hits[:5]) if hits else "no such text"}')
 
 
+INDEX = 'data/corrections.tsv'
+COLUMNS = ['commit', 'text', 'from', 'to', 'act_path', 'file', 'blob']
+CORRECTIONS_FORMAT = ('%H%x1e%(trailers:key=Corrects,valueonly,separator=%x1f)%x1e'
+                      '%(trailers:key=Act-path,valueonly,separator=%x1f)%x1e%(trailers:key=Files,valueonly,separator=%x1f)%x1d')
+
+
+def _under(path: str, base: str) -> bool:
+    return path == base or path.startswith(base + '/')
+
+
+def scan_corrections(span: str) -> list[list[str]]:
+    """Index rows (COLUMNS) for the correction commits in `span` (a rev-list range), oldest first. Only Corrects
+    lines with a <from>..<to> range give rows; an open range (<from>..) is written with an empty `to`."""
+    out = git('-c', 'core.quotePath=false', 'log', '--no-merges', '--reverse', '--grep=^Kind: *correction',
+              f'--format={CORRECTIONS_FORMAT}', span)
+    rows = []
+    for rec in out.split('\x1d'):
+        h, cor, apath, named = (rec.strip('\n').split('\x1e') + [''] * 3)[:4]
+        if not h:
+            continue
+        ranges = []
+        for line in cor.split('\x1f'):
+            parts = line.split()
+            if len(parts) == 2 and '..' in parts[1] and re.fullmatch(r'\d{4}-\d\d-\d\d\.\.(\d{4}-\d\d-\d\d)?', parts[1]):
+                a, _, b = parts[1].partition('..')
+                ranges.append((parts[0], a, b))
+        if not ranges:
+            continue
+        given = [p.strip().rstrip('/') for p in apath.split('\x1f') if p.strip()]
+        listed = [p.strip() for p in named.split('\x1f') if p.strip()]
+        for i, (text, a, b) in enumerate(ranges):
+            base = given[i] if i < len(given) else text
+            if listed:
+                mine = [p for p in listed if _under(p, base)]
+                have = {}
+                if mine:
+                    for line in git('-c', 'core.quotePath=false', 'ls-tree', '-r', h, '--', *mine).splitlines():
+                        meta, _, p = line.partition('\t')
+                        have[p] = meta.split()[2]
+                files = [(p, have.get(p, '-')) for p in mine]
+            else:
+                files = []
+                f = git('-c', 'core.quotePath=false', 'diff-tree', '-r', '-z', '--no-renames', '--no-commit-id',
+                        f'{h}^', h, '--', base).split('\0')
+                for meta, p in zip(f[0::2], f[1::2]):
+                    m = meta.split()
+                    if p.endswith('.md') and not p.endswith('/README.md'):
+                        files.append((p, '-' if m[4] == 'D' else m[3]))
+            rows += [[h, text, a, b, base, p, o] for p, o in files]
+    return rows
+
+
+def write_index() -> None:
+    """Rewrites data/corrections.tsv in the working tree from main's whole history."""
+    tip = git('rev-parse', 'main').strip()
+    rows = scan_corrections('main')
+    with open(INDEX, 'w', encoding='utf-8', newline='\n') as fh:
+        fh.write(f'# complete through {tip}\n' + '\t'.join(COLUMNS) + '\n')
+        fh.writelines('\t'.join(r) + '\n' for r in rows)
+    print(f'{INDEX}: {len(rows)} file row(s) from {len({r[0] for r in rows})} correction(s), through {tip[:12]}')
+
+
+def corrections() -> list[list[str]]:
+    """Index rows for main: data/corrections.tsv, then a scan of the commits after the one it is complete through.
+    With no usable index, the whole history is scanned (slow on this repository)."""
+    try:
+        text = git('show', f'main:{INDEX}')
+    except subprocess.CalledProcessError:
+        return scan_corrections('main')
+    lines = text.splitlines()
+    tip = lines[0].split()[-1] if lines and lines[0].startswith('# complete through ') else ''
+    rows = [l.split('\t') for l in lines[2:] if l.strip()]
+    ok = tip and subprocess.run(['git', 'merge-base', '--is-ancestor', tip, 'main'], capture_output=True).returncode == 0
+    return rows + scan_corrections(f'{tip}..main') if ok else scan_corrections('main')
+
+
+def range_end(row: list[str]) -> str:
+    """The last day of a row's range; an open range ends the day before the text's next ordinary commit."""
+    if row[3]:
+        return row[3]
+    later = [d for d in git('log', '--no-merges', '--format=%(trailers:key=In-force,valueonly,separator=)', 'main',
+                            '--', row[4]).split() if d > row[2]]
+    return (dt.date.fromisoformat(min(later)) - dt.timedelta(days=1)).isoformat() if later else '9999-12-31'
+
+
+def corrected(day: str, target: str, files: dict[str, str]) -> dict[str, str]:
+    """{path: blob} under `target` (a folder or one .md file) on `day`, with the ranged corrections applied."""
+    for row in corrections():
+        h, text, a, b, base, path, blob = row
+        if not (_under(path, target) and a <= day):
+            continue
+        if day <= range_end(row):
+            if blob == '-':
+                files.pop(path, None)
+            else:
+                files[path] = blob
+    return files
+
+
 def order(path: str) -> tuple:
     name = path.rsplit('/', 1)[1][:-3]
     return tuple((0, int(p), '') if p.isdigit() else (1, 0, p) for p in re.split(r'(\d+)', name) if p)
@@ -74,6 +180,8 @@ def order(path: str) -> tuple:
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if '--index' in sys.argv:
+        return write_index()
     if len(args) < 2:
         sys.exit(__doc__)
     day = args[0]
@@ -87,14 +195,16 @@ def main():
         if not target.endswith('.md'):
             target += '.md'
     if target.endswith('.md'):
-        try:
-            sys.stdout.write(git('show', f'{commit}:{target}'))
-        except subprocess.CalledProcessError:
+        rows = [l.split('\t') for l in git('-c', 'core.quotePath=false', 'ls-tree', commit, '--', target).splitlines()]
+        found = corrected(day, target, {path: meta.split()[2] for meta, path in rows})
+        if target not in found:
             sys.exit(f'{target} was not in force on {day}.')
+        sys.stdout.write(git('cat-file', 'blob', found[target]))
         return
-    rows = [l.split('\t') for l in git('ls-tree', '-r', commit, target + '/').splitlines()]
-    files = sorted(((meta.split()[2], path) for meta, path in rows if path.endswith('.md') and not path.endswith('/index.md')),
-                   key=lambda r: (r[1].rsplit('/', 1)[0], order(r[1])))
+    rows = [l.split('\t') for l in git('-c', 'core.quotePath=false', 'ls-tree', '-r', commit, target + '/').splitlines()]
+    found = corrected(day, target, {path: meta.split()[2] for meta, path in rows
+                                    if path.endswith('.md') and not path.endswith('/index.md')})
+    files = sorted(((blob, path) for path, blob in found.items()), key=lambda r: (r[1].rsplit('/', 1)[0], order(r[1])))
     if not files:
         sys.exit(f'{target} has no article in force on {day}.')
     if '--list' in sys.argv or (len(files) > LIST_ABOVE and '--text' not in sys.argv):
