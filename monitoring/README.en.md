@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for France only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-22 15:04 UTC, LEGI, DILA's open data of consolidated law (the data behind Légifrance): 1 addresses read; 0 added, 0 changed, 0 removed; the check failed; 1182 not published, 0 of them with no reason.
+**Last check:** 2026-12-26 21:11 UTC, LEGI, DILA's open data of consolidated law (the data behind Légifrance): 5 addresses read; 116 added, 606 changed, 8 removed; the check failed; 1336 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -19,6 +19,9 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 20:57](checks/2026-12.md#fr-legi-20261226t205725z) | legi | 5 | 116 | 606 | 8 | 1336 (0) | the check failed | — |
+| [2026-12-23 08:00](checks/2026-12.md#fr-legi-20261223t080033z) | legi | 1 | 0 | 0 | 0 | 1215 (0) | the check failed | — |
+| [2026-12-23 05:00](checks/2026-12.md#fr-legi-20261223t050037z) | legi | 2 | 29 | 154 | 3 | 1215 (0) | the check failed | — |
 | [2026-12-22 15:00](checks/2026-12.md#fr-legi-20261222t150032z) | legi | 1 | 0 | 0 | 0 | 1182 (0) | the check failed | — |
 | [2026-12-22 14:00](checks/2026-12.md#fr-legi-20261222t140032z) | legi | 1 | 0 | 0 | 0 | 1182 (0) | the check failed | — |
 | [2026-12-22 13:00](checks/2026-12.md#fr-legi-20261222t130032z) | legi | 1 | 0 | 0 | 0 | 1182 (0) | the check failed | — |
@@ -222,17 +225,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-11-27 09:00](checks/2026-11.md#fr-legi-20261127t090033z) | legi | 1 | 0 | 0 | 0 | 231 (0) | the check failed | — |
 | [2026-11-27 08:00](checks/2026-11.md#fr-legi-20261127t080034z) | legi | 1 | 0 | 0 | 0 | 231 (0) | the check failed | — |
 | [2026-11-27 05:00](checks/2026-11.md#fr-legi-20261127t050035z) | legi | 2 | 29 | 291 | 5 | 231 (0) | the check failed | — |
-| [2026-11-26 15:06](checks/2026-11.md#fr-legi-20261126t150646z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 14:00](checks/2026-11.md#fr-legi-20261126t140034z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 13:00](checks/2026-11.md#fr-legi-20261126t130036z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 12:00](checks/2026-11.md#fr-legi-20261126t120036z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 11:00](checks/2026-11.md#fr-legi-20261126t110035z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 10:00](checks/2026-11.md#fr-legi-20261126t100035z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 09:16](checks/2026-11.md#fr-legi-20261126t091643z) | legi | 1 | 0 | 0 | 0 | 188 (0) | the check failed | — |
-| [2026-11-26 05:00](checks/2026-11.md#fr-legi-20261126t050035z) | legi | 2 | 24 | 255 | 2 | 188 (0) | the check failed | — |
-| [2026-11-25 05:00](checks/2026-11.md#fr-legi-20261125t050033z) | legi | 5 | 19 | 299 | 5 | 133 (0) | changes found | [27](https://github.com/lexifina/france-law/compare/569bbdfc939b...dcac01217cf9) |
-| [2026-11-24 05:01](checks/2026-11.md#fr-legi-20261124t050102z) | legi | 5 | 51 | 175 | 7 | 133 (0) | changes found | [65](https://github.com/lexifina/france-law/compare/ebfeabbc39db...d64fce15d982) |
-| [2026-11-23 15:00](checks/2026-11.md#fr-legi-20261123t150001z) | legi | 8 | 82 | 584 | 12 | 131 (0) | changes found | [124](https://github.com/lexifina/france-law/compare/d5d80b17e4c3...031498b1aeb0) |
 
 ## Check it yourself
 

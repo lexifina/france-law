@@ -9,7 +9,7 @@ Comment global-law mesure l’actualité de chaque pays : [global-law FRESHNESS.
 ### LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) · `france/national/acts`
 
 - Dernière lecture de la source officielle, chaque acte de ce dépôt comparé à elle : **2026-11-25 05:08 UTC**.
-- Actes dans ce dépôt : 119 384 ; à jour par rapport à la source : 118 958 ; modifiés à la source depuis la version d’ici : 379 ; plus à la source : 47.
-- Non publiés : 1182 (modifié à la source depuis la version d’ici: 379, nouveau à la source, pas encore publié ici: 611, présent ici, plus à la source: 47, en vigueur plus tard: 145) ; sans motif : 0.
+- Actes dans ce dépôt : 119 384 ; à jour par rapport à la source : 118 938 ; modifiés à la source depuis la version d’ici : 396 ; plus à la source : 50.
+- Non publiés : 1336 (modifié à la source depuis la version d’ici: 396, nouveau à la source, pas encore publié ici: 722, présent ici, plus à la source: 50, en vigueur plus tard: 168) ; sans motif : 0.
 
 En détail : [monitoring/](monitoring/README.md). Pour les programmes : [data/checks/latest.json](data/checks/latest.json).

@@ -6,7 +6,7 @@
 
 Comment global-law surveille chaque pays : [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Cette page fait de même pour France seulement : chaque lecture d’une source officielle, sa date et ce qui en est ressorti (actes ajoutés, modifiés et retirés). La forme lisible par machine est dans [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), dans `git log` sous forme de commits `Kind: check`, et mois par mois dans [checks/](checks/).
 
-**Dernière vérification :** 2026-12-22 15:04 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 1182 non publiés, dont 0 sans motif.
+**Dernière vérification :** 2026-12-26 21:11 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 5 adresses lues ; 116 ajoutés, 606 modifiés, 8 retirés ; la vérification a échoué ; 1336 non publiés, dont 0 sans motif.
 
 ## Sources
 
@@ -19,6 +19,9 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 
 | Début (UTC) | Source | Lues | Ajoutés | Modifiés | Retirés | Non publiés (sans motif) | Résultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-26 20:57](checks/2026-12.md#fr-legi-20261226t205725z) | legi | 5 | 116 | 606 | 8 | 1336 (0) | la vérification a échoué | — |
+| [2026-12-23 08:00](checks/2026-12.md#fr-legi-20261223t080033z) | legi | 1 | 0 | 0 | 0 | 1215 (0) | la vérification a échoué | — |
+| [2026-12-23 05:00](checks/2026-12.md#fr-legi-20261223t050037z) | legi | 2 | 29 | 154 | 3 | 1215 (0) | la vérification a échoué | — |
 | [2026-12-22 15:00](checks/2026-12.md#fr-legi-20261222t150032z) | legi | 1 | 0 | 0 | 0 | 1182 (0) | la vérification a échoué | — |
 | [2026-12-22 14:00](checks/2026-12.md#fr-legi-20261222t140032z) | legi | 1 | 0 | 0 | 0 | 1182 (0) | la vérification a échoué | — |
 | [2026-12-22 13:00](checks/2026-12.md#fr-legi-20261222t130032z) | legi | 1 | 0 | 0 | 0 | 1182 (0) | la vérification a échoué | — |
@@ -222,17 +225,6 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 | [2026-11-27 09:00](checks/2026-11.md#fr-legi-20261127t090033z) | legi | 1 | 0 | 0 | 0 | 231 (0) | la vérification a échoué | — |
 | [2026-11-27 08:00](checks/2026-11.md#fr-legi-20261127t080034z) | legi | 1 | 0 | 0 | 0 | 231 (0) | la vérification a échoué | — |
 | [2026-11-27 05:00](checks/2026-11.md#fr-legi-20261127t050035z) | legi | 2 | 29 | 291 | 5 | 231 (0) | la vérification a échoué | — |
-| [2026-11-26 15:06](checks/2026-11.md#fr-legi-20261126t150646z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 14:00](checks/2026-11.md#fr-legi-20261126t140034z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 13:00](checks/2026-11.md#fr-legi-20261126t130036z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 12:00](checks/2026-11.md#fr-legi-20261126t120036z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 11:00](checks/2026-11.md#fr-legi-20261126t110035z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 10:00](checks/2026-11.md#fr-legi-20261126t100035z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 09:16](checks/2026-11.md#fr-legi-20261126t091643z) | legi | 1 | 0 | 0 | 0 | 188 (0) | la vérification a échoué | — |
-| [2026-11-26 05:00](checks/2026-11.md#fr-legi-20261126t050035z) | legi | 2 | 24 | 255 | 2 | 188 (0) | la vérification a échoué | — |
-| [2026-11-25 05:00](checks/2026-11.md#fr-legi-20261125t050033z) | legi | 5 | 19 | 299 | 5 | 133 (0) | changements constatés | [27](https://github.com/lexifina/france-law/compare/569bbdfc939b...dcac01217cf9) |
-| [2026-11-24 05:01](checks/2026-11.md#fr-legi-20261124t050102z) | legi | 5 | 51 | 175 | 7 | 133 (0) | changements constatés | [65](https://github.com/lexifina/france-law/compare/ebfeabbc39db...d64fce15d982) |
-| [2026-11-23 15:00](checks/2026-11.md#fr-legi-20261123t150001z) | legi | 8 | 82 | 584 | 12 | 131 (0) | changements constatés | [124](https://github.com/lexifina/france-law/compare/d5d80b17e4c3...031498b1aeb0) |
 
 ## Vérifiez vous-même
 
