@@ -7,11 +7,7 @@ https://echanges.dila.gouv.fr/OPENDATA/LEGI/ et sur Légifrance (https://www.leg
 Données réutilisées sous la Licence Ouverte / Open Licence version 2.0 (Etalab), dont le texte suit.
 Dernière mise à jour des données : 2026-10-28 (archives listées dans data/archives.json).
 
-The LEGI database is published by DILA under the Licence Ouverte
-2.0 (data.gouv.fr dataset "LEGI: Codes, lois et règlements consolidés", licence fr-lo), which allows free reuse,
-including commercial, provided the source and the date of its last update are cited, as above. The files here are a
-mechanical transformation of LEGI: the text of each article version is LEGI's, with markup turned into plain text;
-nothing was written or summarised by hand or by an AI model.
+The LEGI database is published by DILA under the Licence Ouverte 2.0 (data.gouv.fr dataset "LEGI: Codes, lois et règlements consolidés", licence fr-lo), which allows free reuse, including commercial, provided the source and the date of its last update are cited, as above.
 
 2. THE TOOLS AND DOCUMENTATION (tools/, README.md, REPRODUCE.md, corpus.json, the index.md files)
 

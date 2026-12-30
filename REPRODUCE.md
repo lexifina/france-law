@@ -1,7 +1,7 @@
 # How this history was made, and how to make it again
 
-This file records how the repository was built: the sources, the commands, the software, the decisions, and what an
-AI model did and did not do. The build writes it, so it describes the build that made this commit.
+This file records how the repository was built: the sources, the commands, the software, the decisions. The build
+writes it, so it describes the build that made this commit.
 
 ## Short version
 
@@ -24,12 +24,11 @@ git -C ../rebuilt rev-parse main~1       # the same hash as this repository's la
 
 ## Sources
 
-All legal text and all information about versions, dates and amending texts come from **LEGI**, the database of
-consolidated French law that the Direction de l'information légale et administrative (DILA) publishes as open data at
-https://echanges.dila.gouv.fr/OPENDATA/LEGI/, the same data as Légifrance. Nothing was typed in, summarised or rewritten.
-The build read 479 archives: the full dump `Freemium_legi_global_20250713-140000.tar.gz` and the daily updates after it, up to `LEGI_20261027-211214.tar.gz`.
-Each is listed with its size and sha256 in `data/archives.json`. They were downloaded one at a time, with curl, from
-DILA's open-data server. The licence is the Licence Ouverte 2.0 (see LICENSE); the server has no robots.txt rules for it.
+All legal text and all information about versions, dates and amending texts come from **LEGI**, the database of consolidated French law that the Direction de
+l'information légale et administrative (DILA) publishes as open data at https://echanges.dila.gouv.fr/OPENDATA/LEGI/, the same data as Légifrance. Nothing
+was typed in, summarised or rewritten. The build read 479 archives: the full dump `Freemium_legi_global_20250713-140000.tar.gz` and the daily updates after
+it, up to `LEGI_20261027-211214.tar.gz`. Each is listed with its size and sha256 in `data/archives.json`. They were downloaded one at a time, with curl, from
+DILA's open-data server. The licence is the Licence Ouverte 2.0 (see LICENSE).
 
 | What LEGI gives | Where it goes |
 | --- | --- |
@@ -85,20 +84,15 @@ Everything below is done by `tools/build.py`, deterministically.
 - First versions without a link are credited to their own text, except in codes, whose first versions come from many
   texts.
 - Section headings are not reproduced; files are flat in each text's folder.
-- Accords d'entreprise (DILA ACCO): taken on Lexifina's decision of 2026-11-18 ("take them; only remove names if we
-  have to"). Signatories' names are kept, since they sign as representatives of the company or of a union. Lines giving
-  a home address, a date or place of birth or a social-security number are replaced by a note, and an agreement about
-  one named employee (transaction, rupture conventionnelle) is kept as metadata only.
-- Assemblée nationale archives 1958-2002 (archives.assemblee-nationale.fr): taken on Lexifina's decision of
-  2026-11-18, under the terms of the Assemblée's legal notice (reproduction free of charge, without alteration, with the
-  source and a link to the original). The text is the PDF's own text layer, made by the Assemblée nationale's optical
-  character recognition, reproduced as is; every record links to its PDF.
+- Signatories' names are kept, since they sign as representatives of the company or of a union. Lines giving a home
+  address, a date or place of birth or a social-security number are replaced by a note, and an agreement about one
+  named employee (transaction, rupture conventionnelle) is kept as metadata only.
+- The text is the PDF's own text layer, made by the Assemblée nationale's optical character recognition, reproduced as
+  is; every record links to its PDF.
 - Local authorities' acts (data.gouv.fr): only datasets of public bodies; an act whose object or text names a private
   person, or that is an individual measure, is kept as metadata only; scanned PDFs without a text layer are metadata and
   a link (no character recognition of local acts).
 
 ## What an AI model did
 
-The builder, scanners, tools and this documentation were written by an AI coding agent working for
-Lexifina. No model reads, writes or changes legal text: the build is a deterministic program
-over DILA's data, and no model runs during it.
+The code that builds this repository was written with AI tools. No model output is used as legal text.
