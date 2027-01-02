@@ -6,7 +6,7 @@
 
 Comment global-law surveille chaque pays : [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Cette page fait de même pour France seulement : chaque lecture d’une source officielle, sa date et ce qui en est ressorti (actes ajoutés, modifiés et retirés). La forme lisible par machine est dans [data/checks/](../data/checks/) (JSON Lines, schéma `lexifina-check/1`), dans `git log` sous forme de commits `Kind: check`, et mois par mois dans [checks/](checks/).
 
-**Dernière vérification :** 2026-12-29 15:04 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 1465 non publiés, dont 0 sans motif.
+**Dernière vérification :** 2027-01-02 15:36 UTC, LEGI, données ouvertes de la DILA sur le droit consolidé (les données de Légifrance) : 1 adresses lues ; 0 ajoutés, 0 modifiés, 0 retirés ; la vérification a échoué ; 2163 non publiés, dont 0 sans motif.
 
 ## Sources
 
@@ -19,6 +19,23 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 
 | Début (UTC) | Source | Lues | Ajoutés | Modifiés | Retirés | Non publiés (sans motif) | Résultat | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:00](checks/2027-01.md#fr-legi-20270102t150040z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-02 14:00](checks/2027-01.md#fr-legi-20270102t140040z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-02 13:00](checks/2027-01.md#fr-legi-20270102t130036z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-02 12:00](checks/2027-01.md#fr-legi-20270102t120035z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-02 11:00](checks/2027-01.md#fr-legi-20270102t110032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-02 10:00](checks/2027-01.md#fr-legi-20270102t100032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-02 08:00](checks/2027-01.md#fr-legi-20270102t080032z) | legi | 2 | 0 | 102 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 14:00](checks/2027-01.md#fr-legi-20270101t140032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 13:00](checks/2027-01.md#fr-legi-20270101t130032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 12:00](checks/2027-01.md#fr-legi-20270101t120032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 11:00](checks/2027-01.md#fr-legi-20270101t110032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 10:00](checks/2027-01.md#fr-legi-20270101t100032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 09:00](checks/2027-01.md#fr-legi-20270101t090032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 08:00](checks/2027-01.md#fr-legi-20270101t080032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | la vérification a échoué | — |
+| [2027-01-01 05:00](checks/2027-01.md#fr-legi-20270101t050034z) | legi | 2 | 74 | 1057 | 2 | 2163 (0) | la vérification a échoué | — |
+| [2026-12-31 11:00](checks/2026-12.md#fr-legi-20261231t110033z) | legi | 1 | 0 | 0 | 0 | 1702 (0) | la vérification a échoué | — |
+| [2026-12-31 05:00](checks/2026-12.md#fr-legi-20261231t050037z) | legi | 3 | 156 | 909 | 8 | 1702 (0) | la vérification a échoué | — |
 | [2026-12-29 15:00](checks/2026-12.md#fr-legi-20261229t150033z) | legi | 1 | 0 | 0 | 0 | 1465 (0) | la vérification a échoué | — |
 | [2026-12-29 14:00](checks/2026-12.md#fr-legi-20261229t140033z) | legi | 1 | 0 | 0 | 0 | 1465 (0) | la vérification a échoué | — |
 | [2026-12-29 13:00](checks/2026-12.md#fr-legi-20261229t130033z) | legi | 1 | 0 | 0 | 0 | 1465 (0) | la vérification a échoué | — |
@@ -173,42 +190,6 @@ Comment global-law surveille chaque pays : [global-law monitoring/](https://gith
 | [2026-12-04 09:00](checks/2026-12.md#fr-legi-20261204t090033z) | legi | 1 | 0 | 0 | 0 | 483 (0) | la vérification a échoué | — |
 | [2026-12-04 08:00](checks/2026-12.md#fr-legi-20261204t080034z) | legi | 1 | 0 | 0 | 0 | 483 (0) | la vérification a échoué | — |
 | [2026-12-04 05:00](checks/2026-12.md#fr-legi-20261204t050038z) | legi | 2 | 23 | 184 | 4 | 483 (0) | la vérification a échoué | — |
-| [2026-12-03 15:00](checks/2026-12.md#fr-legi-20261203t150034z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 14:00](checks/2026-12.md#fr-legi-20261203t140033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 13:00](checks/2026-12.md#fr-legi-20261203t130039z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 12:00](checks/2026-12.md#fr-legi-20261203t120033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 11:00](checks/2026-12.md#fr-legi-20261203t110033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 10:00](checks/2026-12.md#fr-legi-20261203t100038z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 09:00](checks/2026-12.md#fr-legi-20261203t090033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 08:00](checks/2026-12.md#fr-legi-20261203t080034z) | legi | 1 | 0 | 0 | 0 | 451 (0) | la vérification a échoué | — |
-| [2026-12-03 05:00](checks/2026-12.md#fr-legi-20261203t050038z) | legi | 2 | 34 | 128 | 7 | 451 (0) | la vérification a échoué | — |
-| [2026-12-02 15:00](checks/2026-12.md#fr-legi-20261202t150033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 14:00](checks/2026-12.md#fr-legi-20261202t140033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 13:00](checks/2026-12.md#fr-legi-20261202t130037z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 12:00](checks/2026-12.md#fr-legi-20261202t120033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 11:00](checks/2026-12.md#fr-legi-20261202t110034z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 10:00](checks/2026-12.md#fr-legi-20261202t100033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 09:00](checks/2026-12.md#fr-legi-20261202t090033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 08:00](checks/2026-12.md#fr-legi-20261202t080033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | la vérification a échoué | — |
-| [2026-12-02 05:00](checks/2026-12.md#fr-legi-20261202t050037z) | legi | 2 | 19 | 189 | 5 | 411 (0) | la vérification a échoué | — |
-| [2026-12-01 15:00](checks/2026-12.md#fr-legi-20261201t150034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 14:00](checks/2026-12.md#fr-legi-20261201t140033z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 13:00](checks/2026-12.md#fr-legi-20261201t130038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 12:00](checks/2026-12.md#fr-legi-20261201t120038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 11:00](checks/2026-12.md#fr-legi-20261201t110038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 09:00](checks/2026-12.md#fr-legi-20261201t090034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 08:00](checks/2026-12.md#fr-legi-20261201t080034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | la vérification a échoué | — |
-| [2026-12-01 05:00](checks/2026-12.md#fr-legi-20261201t050037z) | legi | 2 | 44 | 174 | 8 | 386 (0) | la vérification a échoué | — |
-| [2026-11-30 15:00](checks/2026-11.md#fr-legi-20261130t150042z) | legi | 1 | 0 | 0 | 0 | 306 (0) | la vérification a échoué | — |
-| [2026-11-30 14:00](checks/2026-11.md#fr-legi-20261130t140041z) | legi | 1 | 0 | 0 | 0 | 306 (0) | la vérification a échoué | — |
-| [2026-11-30 13:00](checks/2026-11.md#fr-legi-20261130t130034z) | legi | 1 | 0 | 0 | 0 | 306 (0) | la vérification a échoué | — |
-| [2026-11-30 12:00](checks/2026-11.md#fr-legi-20261130t120030z) | legi | 1 | 0 | 0 | 0 | 306 (0) | la vérification a échoué | — |
-| [2026-11-30 11:00](checks/2026-11.md#fr-legi-20261130t110041z) | legi | 1 | 0 | 0 | 0 | 306 (0) | la vérification a échoué | — |
-| [2026-11-30 10:00](checks/2026-11.md#fr-legi-20261130t100040z) | legi | 2 | 1 | 0 | 0 | 306 (0) | la vérification a échoué | — |
-| [2026-11-30 09:00](checks/2026-11.md#fr-legi-20261130t090033z) | legi | 1 | 0 | 0 | 0 | 305 (0) | la vérification a échoué | — |
-| [2026-11-30 08:00](checks/2026-11.md#fr-legi-20261130t080033z) | legi | 1 | 0 | 0 | 0 | 305 (0) | la vérification a échoué | — |
-| [2026-11-30 05:00](checks/2026-11.md#fr-legi-20261130t050036z) | legi | 2 | 0 | 70 | 0 | 305 (0) | la vérification a échoué | — |
-| [2026-11-29 16:00](checks/2026-11.md#fr-legi-20261129t160040z) | legi | 1 | 0 | 0 | 0 | 305 (0) | la vérification a échoué | — |
 
 ## Vérifiez vous-même
 

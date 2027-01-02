@@ -1,28 +1,28 @@
 {
- "generated": "2026-12-29T15:04:51Z",
+ "generated": "2027-01-02T15:36:28Z",
  "latest": {
   "legi|france/national/acts": {
-   "attempt": 8,
+   "attempt": 7,
    "audit": null,
    "census": {
     "checked": 119384,
-    "current": 118904,
+    "current": 118421,
     "gone": 52,
     "held": 119384,
     "newest_at_source": "LEGITEXT000054665397",
     "newest_in_repo": "LEGITEXT000054665397",
-    "pending": 428,
-    "repo": 119274,
-    "source_in_scope": 120075
+    "pending": 911,
+    "repo": 119143,
+    "source_in_scope": 120287
    },
-   "check_id": "fr-legi-20261229T150033Z",
+   "check_id": "fr-legi-20270102T150040Z",
    "commits": null,
    "corpus": "france/national/acts",
    "error": "RuntimeError: gate: 4 folder(s) differ from the builder's render, e.g. [\"constitution/constitution-1958: ['notes.json']\", \"textes/arrete/2025/arrete-2025-09-03-206618: ['ANNEXE-1.md', 'ANNEXE-2.md']\", \"textes/arrete/2026/arrete-2026-11-19-112970: ['ANNEXE.md', 'Annexe.md']\"]",
-   "finished": "2026-12-29T15:04:49Z",
+   "finished": "2027-01-02T15:36:09Z",
    "flags": [],
-   "gap": 1465,
-   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 54 daily increments to LEGI_20261228-223934.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 155,860 texts, 120,075 with an article in force today (699,730 article files); the 35,601 others (repealed or spent) are in the history only, not listed",
+   "gap": 2163,
+   "note": "LEGI mirror: Freemium_legi_global_20261108-140000.tar.gz and 58 daily increments to LEGI_20270101-210730.tar.gz; this check read 0 increment(s) (none new); the repository's LEGI record reaches 2026-11-25. LEGI holds 156,082 texts, 120,287 with an article in force today (701,334 article files); the 35,739 others (repealed or spent) are in the history only, not listed",
    "outcome": "failed",
    "published": {
     "added": [],
@@ -37,21 +37,21 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-28",
+   "snapshot": "2027-01-01",
    "source": "legi",
-   "started": "2026-12-29T15:00:33Z",
+   "started": "2027-01-02T15:00:40Z",
    "unexplained": 0,
    "update": {
-    "correction_files": 962,
-    "corrections": 182,
+    "correction_files": 1103,
+    "corrections": 215,
     "cut": false,
     "extra_folders": 52,
-    "held_folders": 483,
-    "last_day": "2026-12-28",
-    "law_commits": 846,
-    "texts": 1233,
-    "touched_folders": 1284,
-    "until": "2026-12-29"
+    "held_folders": 972,
+    "last_day": "2027-01-01",
+    "law_commits": 1412,
+    "texts": 2069,
+    "touched_folders": 2115,
+    "until": "2027-01-02"
    },
    "verify": null
   }

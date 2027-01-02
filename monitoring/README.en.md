@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for France only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-29 15:04 UTC, LEGI, DILA's open data of consolidated law (the data behind Légifrance): 1 addresses read; 0 added, 0 changed, 0 removed; the check failed; 1465 not published, 0 of them with no reason.
+**Last check:** 2027-01-02 15:36 UTC, LEGI, DILA's open data of consolidated law (the data behind Légifrance): 1 addresses read; 0 added, 0 changed, 0 removed; the check failed; 2163 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -19,6 +19,23 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 15:00](checks/2027-01.md#fr-legi-20270102t150040z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-02 14:00](checks/2027-01.md#fr-legi-20270102t140040z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-02 13:00](checks/2027-01.md#fr-legi-20270102t130036z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-02 12:00](checks/2027-01.md#fr-legi-20270102t120035z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-02 11:00](checks/2027-01.md#fr-legi-20270102t110032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-02 10:00](checks/2027-01.md#fr-legi-20270102t100032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-02 08:00](checks/2027-01.md#fr-legi-20270102t080032z) | legi | 2 | 0 | 102 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 14:00](checks/2027-01.md#fr-legi-20270101t140032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 13:00](checks/2027-01.md#fr-legi-20270101t130032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 12:00](checks/2027-01.md#fr-legi-20270101t120032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 11:00](checks/2027-01.md#fr-legi-20270101t110032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 10:00](checks/2027-01.md#fr-legi-20270101t100032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 09:00](checks/2027-01.md#fr-legi-20270101t090032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 08:00](checks/2027-01.md#fr-legi-20270101t080032z) | legi | 1 | 0 | 0 | 0 | 2163 (0) | the check failed | — |
+| [2027-01-01 05:00](checks/2027-01.md#fr-legi-20270101t050034z) | legi | 2 | 74 | 1057 | 2 | 2163 (0) | the check failed | — |
+| [2026-12-31 11:00](checks/2026-12.md#fr-legi-20261231t110033z) | legi | 1 | 0 | 0 | 0 | 1702 (0) | the check failed | — |
+| [2026-12-31 05:00](checks/2026-12.md#fr-legi-20261231t050037z) | legi | 3 | 156 | 909 | 8 | 1702 (0) | the check failed | — |
 | [2026-12-29 15:00](checks/2026-12.md#fr-legi-20261229t150033z) | legi | 1 | 0 | 0 | 0 | 1465 (0) | the check failed | — |
 | [2026-12-29 14:00](checks/2026-12.md#fr-legi-20261229t140033z) | legi | 1 | 0 | 0 | 0 | 1465 (0) | the check failed | — |
 | [2026-12-29 13:00](checks/2026-12.md#fr-legi-20261229t130033z) | legi | 1 | 0 | 0 | 0 | 1465 (0) | the check failed | — |
@@ -173,42 +190,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-04 09:00](checks/2026-12.md#fr-legi-20261204t090033z) | legi | 1 | 0 | 0 | 0 | 483 (0) | the check failed | — |
 | [2026-12-04 08:00](checks/2026-12.md#fr-legi-20261204t080034z) | legi | 1 | 0 | 0 | 0 | 483 (0) | the check failed | — |
 | [2026-12-04 05:00](checks/2026-12.md#fr-legi-20261204t050038z) | legi | 2 | 23 | 184 | 4 | 483 (0) | the check failed | — |
-| [2026-12-03 15:00](checks/2026-12.md#fr-legi-20261203t150034z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 14:00](checks/2026-12.md#fr-legi-20261203t140033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 13:00](checks/2026-12.md#fr-legi-20261203t130039z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 12:00](checks/2026-12.md#fr-legi-20261203t120033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 11:00](checks/2026-12.md#fr-legi-20261203t110033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 10:00](checks/2026-12.md#fr-legi-20261203t100038z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 09:00](checks/2026-12.md#fr-legi-20261203t090033z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 08:00](checks/2026-12.md#fr-legi-20261203t080034z) | legi | 1 | 0 | 0 | 0 | 451 (0) | the check failed | — |
-| [2026-12-03 05:00](checks/2026-12.md#fr-legi-20261203t050038z) | legi | 2 | 34 | 128 | 7 | 451 (0) | the check failed | — |
-| [2026-12-02 15:00](checks/2026-12.md#fr-legi-20261202t150033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 14:00](checks/2026-12.md#fr-legi-20261202t140033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 13:00](checks/2026-12.md#fr-legi-20261202t130037z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 12:00](checks/2026-12.md#fr-legi-20261202t120033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 11:00](checks/2026-12.md#fr-legi-20261202t110034z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 10:00](checks/2026-12.md#fr-legi-20261202t100033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 09:00](checks/2026-12.md#fr-legi-20261202t090033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 08:00](checks/2026-12.md#fr-legi-20261202t080033z) | legi | 1 | 0 | 0 | 0 | 411 (0) | the check failed | — |
-| [2026-12-02 05:00](checks/2026-12.md#fr-legi-20261202t050037z) | legi | 2 | 19 | 189 | 5 | 411 (0) | the check failed | — |
-| [2026-12-01 15:00](checks/2026-12.md#fr-legi-20261201t150034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 14:00](checks/2026-12.md#fr-legi-20261201t140033z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 13:00](checks/2026-12.md#fr-legi-20261201t130038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 12:00](checks/2026-12.md#fr-legi-20261201t120038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 11:00](checks/2026-12.md#fr-legi-20261201t110038z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 09:00](checks/2026-12.md#fr-legi-20261201t090034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 08:00](checks/2026-12.md#fr-legi-20261201t080034z) | legi | 1 | 0 | 0 | 0 | 386 (0) | the check failed | — |
-| [2026-12-01 05:00](checks/2026-12.md#fr-legi-20261201t050037z) | legi | 2 | 44 | 174 | 8 | 386 (0) | the check failed | — |
-| [2026-11-30 15:00](checks/2026-11.md#fr-legi-20261130t150042z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
-| [2026-11-30 14:00](checks/2026-11.md#fr-legi-20261130t140041z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
-| [2026-11-30 13:00](checks/2026-11.md#fr-legi-20261130t130034z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
-| [2026-11-30 12:00](checks/2026-11.md#fr-legi-20261130t120030z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
-| [2026-11-30 11:00](checks/2026-11.md#fr-legi-20261130t110041z) | legi | 1 | 0 | 0 | 0 | 306 (0) | the check failed | — |
-| [2026-11-30 10:00](checks/2026-11.md#fr-legi-20261130t100040z) | legi | 2 | 1 | 0 | 0 | 306 (0) | the check failed | — |
-| [2026-11-30 09:00](checks/2026-11.md#fr-legi-20261130t090033z) | legi | 1 | 0 | 0 | 0 | 305 (0) | the check failed | — |
-| [2026-11-30 08:00](checks/2026-11.md#fr-legi-20261130t080033z) | legi | 1 | 0 | 0 | 0 | 305 (0) | the check failed | — |
-| [2026-11-30 05:00](checks/2026-11.md#fr-legi-20261130t050036z) | legi | 2 | 0 | 70 | 0 | 305 (0) | the check failed | — |
-| [2026-11-29 16:00](checks/2026-11.md#fr-legi-20261129t160040z) | legi | 1 | 0 | 0 | 0 | 305 (0) | the check failed | — |
 
 ## Check it yourself
 
